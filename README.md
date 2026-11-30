@@ -9,6 +9,7 @@ This C program generates a map with 8 columns and 12 floors. It uses Depth-First
 **Section:** S40B
 
 | Member name | Contribution |
+| --- | --- |
 | Ethan Gadin | [Work completed] |
 | John Emmanuel Mamaril | [Work completed] |
 | Miguel Pedraja | [Work completed] |
