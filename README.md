@@ -62,6 +62,6 @@ The starting Enemy counts toward the safest and most dangerous route scores. In 
 | `map.c` | Generates rooms and edges, prints the map, and calculates bonus weights. |
 | `search.c` | Implements DFS, BFS, and route scoring. |
 | `spire.h` | Contains shared settings, structures, and function declarations. |
-| `MCO2_Report.docx` | Contains the results, runtime comparison, contribution table, and source code. |
+| `MCO2_Report.pdf` | Contains the results, runtime comparison, contribution table, and source code. |
 | `samples/standard_42.txt` | Shows a complete standard run. |
 | `samples/bonus_42.txt` | Shows a complete bonus run. |
