@@ -65,5 +65,3 @@ The starting Enemy counts toward the safest and most dangerous route scores. In 
 | `MCO2_Report.docx` | Contains the results, runtime comparison, contribution table, and source code. |
 | `samples/standard_42.txt` | Shows a complete standard run. |
 | `samples/bonus_42.txt` | Shows a complete bonus run. |
-
-The included samples were generated on Linux. A Windows build can produce a different map with the same seed because C libraries can use different random-number sequences.
