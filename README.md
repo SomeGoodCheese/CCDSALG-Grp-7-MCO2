@@ -10,9 +10,9 @@ This C program generates a map with 8 columns and 12 floors. It uses Depth-First
 
 | Member name | Contribution |
 | --- | --- |
-| Ethan Gadin | [Work completed] |
-| John Emmanuel Mamaril | [Work completed] |
-| Miguel Pedraja | [Work completed] |
+| Ethan Gadin | Search + Documentation |
+| John Emmanuel Mamaril | Main & Map + Documentation |
+| Miguel Pedraja | Spire + Documentation |
 
 ## How to Compile and Run in Windows CMD
 
